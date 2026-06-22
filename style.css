@@ -1,0 +1,119 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f7f5f0; /* Soft warm cream background */
+    color: #4a4a4a; /* Muted charcoal for softer reading text */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.converter-box {
+    background: #ffffff;
+    padding: 35px 30px;
+    border-radius: 24px; /* Extra rounded, friendly corners */
+    box-shadow: 0 10px 25px rgba(163, 155, 142, 0.15); /* Soft cloud-like shadow */
+    width: 360px;
+    box-sizing: border-box;
+    border: 1px solid #efebe4;
+}
+
+h2 {
+    margin-top: 0;
+    margin-bottom: 25px;
+    color: #8e86b7; /* Soft aesthetic pastel lavender */
+    text-align: center;
+    font-size: 1.6rem;
+    font-weight: 600;
+    letter-spacing: -0.5px;
+}
+
+.input-group { 
+    margin-bottom: 20px; 
+}
+
+label {
+    display: block;
+    margin-bottom: 6px;
+    color: #a19da8; /* Soft lilac gray */
+    font-size: 0.85rem;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+input[type="number"], select {
+    width: 100%;
+    padding: 12px 15px;
+    background: #faf9f6; /* Milky white input fields */
+    border: 1.5px solid #eae6df;
+    color: #4a4a4a;
+    border-radius: 12px; /* Smooth rounded inputs */
+    font-size: 1rem;
+    outline: none;
+    box-sizing: border-box;
+    transition: all 0.2s ease;
+}
+
+input[type="number"]:focus, select:focus {
+    border-color: #8e86b7; /* Lavender glow on focus */
+    background: #ffffff;
+}
+
+.selection-row {
+    display: flex;
+    align-items: flex-end;
+    gap: 12px;
+    margin-bottom: 25px;
+}
+
+.select-box { 
+    flex: 1; 
+}
+
+.swap-icon {
+    background: #f1eff5; /* Light soft lavender tint tint */
+    color: #8e86b7;
+    width: 40px;
+    height: 40px;
+    line-height: 38px;
+    text-align: center;
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 1.2rem;
+    margin-bottom: 2px;
+    user-select: none;
+    transition: all 0.2s ease;
+    box-sizing: border-box;
+}
+
+.swap-icon:hover {
+    background: #8e86b7;
+    color: #ffffff;
+    transform: rotate(180deg); /* Cute subtle spinning animation on hover */
+}
+
+.result-display {
+    background: #f4f9f6; /* Very pale sage/mint green background */
+    padding: 20px;
+    border-radius: 16px;
+    text-align: center;
+    border: 1px dashed #cce3d7; /* Cute dashed outline */
+    margin-top: 10px;
+}
+
+#rate-text {
+    margin: 0 0 6px 0;
+    color: #8ca699; /* Muted minty green text */
+    font-size: 0.85rem;
+    font-weight: 500;
+}
+
+#total-result {
+    margin: 0;
+    color: #437059; /* Deeper sage green for readability */
+    font-size: 2rem;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+}

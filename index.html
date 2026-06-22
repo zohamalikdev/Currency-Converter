@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Live Currency Converter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="converter-box">
+        <h2>Currency Converter</h2>
+        
+        <div class="input-group">
+            <label>Amount</label>
+            <input type="number" id="amount-input" value="1" min="1">
+        </div>
+
+        <div class="selection-row">
+            <div class="select-box">
+                <label>From</label>
+                <select id="from-currency">
+                    <option value="USD" selected>USD - US Dollar</option>
+                    <option value="EUR">EUR - Euro</option>
+                    <option value="PKR">PKR - Pakistani Rupee</option>
+                    <option value="GBP">GBP - British Pound</option>
+                    <option value="AED">AED - UAE Dirham</option>
+                </select>
+            </div>
+
+            <div class="swap-icon" id="swap-btn">⇆</div>
+
+            <div class="select-box">
+                <label>To</label>
+                <select id="to-currency">
+                    <option value="USD">USD - US Dollar</option>
+                    <option value="EUR">EUR - Euro</option>
+                    <option value="PKR" selected>PKR - Pakistani Rupee</option>
+                    <option value="GBP">GBP - British Pound</option>
+                    <option value="AED">AED - UAE Dirham</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="result-display">
+            <p id="rate-text">Fetching rates...</p>
+            <h1 id="total-result">0.00</h1>
+        </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
